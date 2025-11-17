@@ -2,6 +2,6 @@
 
 int main()
 {
-	std::cout << "Main function!" << std::endl;
+	std::cout << "Main function have been changed!" << std::endl;
 	return 0;
 }
